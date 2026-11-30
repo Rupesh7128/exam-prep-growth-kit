@@ -42,4 +42,12 @@ We're a small GTM team, and in November 2026 we emailed 277 founders. Practition
 - [How to market an exam prep app when you're the clinician who built it](https://www.kingdomofkumar.com/blog/how-to-market-an-exam-prep-app)
 - [Who board-exam candidates trust: referral partners for an exam prep product](https://www.kingdomofkumar.com/blog/exam-prep-referral-partners)
 
+## Beyond exams
+
+The same playbook for experts who built a tool in their own field.
+
+| Field | Who built it | Guide | Rating gap search (date) |
+|---|---|---|---|
+| Physical therapy | Physios who built rehab and exercise apps | [How to market a physical therapy tool when you're the physio who built it](https://www.kingdomofkumar.com/blog/how-to-market-a-physical-therapy-tool-you-built) | "physical therapy exercise": 44 apps, median 7 ratings, 26 under 10 (30 Nov 2026) |
+
 Pull requests welcome, especially new exams and directories for `referral-partners.md`.
