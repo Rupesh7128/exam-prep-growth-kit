@@ -41,6 +41,7 @@ We're a small GTM team, and in November 2026 we emailed 277 founders. Practition
 
 - [How to market an exam prep app when you're the clinician who built it](https://www.kingdomofkumar.com/blog/how-to-market-an-exam-prep-app)
 - [Who board-exam candidates trust: referral partners for an exam prep product](https://www.kingdomofkumar.com/blog/exam-prep-referral-partners)
+- [How to market an NCLEX prep product when you built it yourself](https://www.kingdomofkumar.com/blog/how-to-market-a-nclex-prep-product) ("NCLEX": 47 apps, median 181 ratings, 11 under 10, 14 Dec 2026)
 
 ## Beyond exams
 
