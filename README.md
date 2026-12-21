@@ -50,5 +50,6 @@ The same playbook for experts who built a tool in their own field.
 | Field | Who built it | Guide | Rating gap search (date) |
 |---|---|---|---|
 | Physical therapy | Physios who built rehab and exercise apps | [How to market a physical therapy tool when you're the physio who built it](https://www.kingdomofkumar.com/blog/how-to-market-a-physical-therapy-tool-you-built) | "physical therapy exercise": 44 apps, median 7 ratings, 26 under 10 (30 Nov 2026) |
+| Law | Lawyers who built legal tools | [How to market a legal tool when you're the lawyer who built it](https://www.kingdomofkumar.com/blog/how-to-market-a-legal-tool-you-built) | "legal research": 23 apps, median 2 ratings, 18 under 10 (21 Dec 2026) |
 
 Pull requests welcome, especially new exams and directories for `referral-partners.md`.
